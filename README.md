@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Fakhar%20Imam%20Zikri&fontAlign=50&fontAlignY=40&color=0:0f2027,50:203a43,100:2c5364&fontColor=38C2FF&desc=AI%20%7C%20ML%20%7C%20Data%20Science&descAlign=50&descAlignY=60" width="100%" alt="banner"/>
+  <img src="./banner.png" width="100%" alt="Fakhar Imam Zikri — AI Engineer"/>
 </div>
 
 <div align="center">
