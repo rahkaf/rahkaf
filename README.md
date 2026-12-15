@@ -9,62 +9,6 @@
 </h1>
 
 <div align="center">
-
-```
-                                     XxxXXXX$$$$$$$$                                   
-                                  XXxxxXXX$$$$$$$$$$$$$                                
-                                XXX$$$$XXXXXXXXXXXX$$$$$X                              
-                              xxX$&$$$$$$$XX$$$$$&$$$$$$$$                             
-                             XXXX$X+;:   :+xX$$$&&&&&&$$$$$                            
-                            XXXX$X;         +X$$$&$$$$$$$$$$                           
-                            $$XX$x:          :+X$&&&&&&&$$$$$                          
-                           $$$$XX;            ::;xX$&&&&&$$$$&                         
-                           $$&&$$;+xxxx+:  :;xXxxxxxxX$&&&&$$                          
-                            $$&&$;;;+xx+;  :++;xXx+;;;x&&&&$$                          
-                            $$&&X  ::::     :  :::: :;+$$XX$&                          
-                             &Xxx                   :;+Xx;;X                           
-                              ; +          :::      :;xX+;;;                           
-                                +;     :;;+x+;     :;+$X:::                            
-                                xx;:;xx+;::;++xX+:;+xX$x;;                             
-                                $$x+x+::    :;;;x+xxX$$$&                              
-                                 $$Xx;  :;+;:::+XXX$$$$&                               
-                                 $$$XX+::::::;xX$$$$&$$                                
-                                  $$$$XXxxxxXX$$$&&$X+                                 
-                                   $$$$$&$$$$$$&&$X++;:                                
-                                    ;;x$$&&&$$$Xxx+;; :XX                              
-                                    :::;;+xxxxx++;;   ;XXXX                            
-                                 XX+  :::::;;;:::    ;XXXXXXX                          
-                            XXXXXxxx    :::::       ;XXXXXXXXXxxX                      
-                        XXXXXXXxxxXx     :         ;xXXXXXXXXXxxxxxxx                  
-                     XxxXxXXxXXxxXx+  +xx+;       :xXXXXXxXXXXXXxxxxxxxxX              
-                   XXXxXxxxXxxXXXXx  xXXxxxX+    :xxxxxXXXXXxxxxxXxxxxxxxxxX           
-                  xXxxXXXXxXXxxXXx+   +xxX$x:    xxxxxxxXxxxxxxxxxxxxxxXXxxXXX         
-                  xXxxxxxXxxXXxxxx    ;x$X:     xxxxxxxxxXXxxxxxxxxxxxxxxXXXXXX        
-                 XXXXXxxxXXxxXXXxx    +xXX     xxxxxxXxxXXxxxxxxxxxxxXXxXXXXXX$$       
-                 xXXxxXxxxXxxxXXx;   ;xxxx    +xxxxxxxxXXxxxxxxxxxxxXXXXXXXXXXX$       
-                xxXXxxxxxxXxxxxXx:  ;Xxxx+   ;xxxxxxxxXxxxxxxxxxxxxXXxXXXXXXXXXX       
-                XXXXXxXXxxXxXXXxx  :XXxxx+  ;xxxxxxxXXxxxxxxxxxxxXXXxXXXXXXXX$$X       
-               XXXXXXxXXxxXxxxXxx  xXXxxx; :xxXxxxxXXxxxxxxxxxxxXXXxXXXXXXXXXX$$       
-               XXxXXXxXXxXXxxxXxx ;XXxxxx :xxxxxxxXXxxxxxxXXXXXXX$XXXXXXXXXXXX$X$      
-               XXXXXXXXxXxXXxXXx+ XXXXxx+ +xxxxxxXXxxxxxXXXXXXXX$XXXXXXXXXXXX$$X$      
-              XXXXXXXXXXXXxXxXXx+;XXXxxx +xxXxxxXXxxxxXXXXXXXXX$$XXXXXXXXXXXXX$$$      
-              XXXXXXXXXXXXXXxxXx+XXXXXxx:xXXxxxXXxxXXXXXXXXXXX$$$XXXXXXXXXXX$X$$$      
-              XxXXXXXXXXXXXXXxXxXXXXXXXxxXXxxXXxxXXXXXXXXXXX$X$&$XXXXXXXXXX$$X$$$      
-              XXXX$$$XXXXXXXXxXX$$XXXXXXXXxxXXXXXXXXXXXXXX$$$$$&$XXXXXXXXXX$XX$$$&     
-             XXXXXXX$XXXXXXXXxXXX$XXXXXXXXXXXXXxXXXXXXXXXX$$$$&$XXXXX$XXXX$$X$$$$$     
-             XXXXXXXXXXXXXXXXXXXX$XXXXXXXXXXXXxXXXXXXXXXX$$$$$&$XXXX$XXXX$$XX$$$$$     
-             XXXXXX$$$XXXXXXXXXXX$$XXXXXX$XXXXXXXXXXXXXX$$$$$$&$XX$$XXXX$$XXX$$$$$     
-            XXXXXXXX$$XXXXXXXXXXX$$XXXXX$XXXXXXXXXXXXXX$$$$$$&&$X$$XXXX$$XXXX$$$$&     
-            XXXXXXXX$$XXXXXXXXXXX$$XXXX$XXXXXXXXXXXXX$$$$$$$$&&$$$XXXXX$$XXXX$$$$      
-            X$XXXXXX$$$XXXXXXXXXX$$XXX$XXXXXXXXXXXXX$$$$$$$$$&$$XXXXXX$XXXXX$$$$$      
-           $XXXXXXX$$$$XXXXXXXXXX$XX$$XXXXXXXXXXXXX$$$$$$$$$&&$XXXXXX$XXXXXX$$$$$      
-
-```
-
-</div>
-
-
-<div align="center">
   <img src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif" alt="coding" width="400"/>
 </div>
 
