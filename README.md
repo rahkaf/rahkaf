@@ -5,7 +5,7 @@
 <div align="center">
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=38C2FF&center=true&vCenter=true&width=940&lines=Hi+%F0%9F%91%8B%2C+I'm+Fakhar+Imam+Zikri;AI%2FML+Expert+%7C+Data+Scientist+in+the+Making;Passionate+Problem+Solver+%7C+Innovation+Driver" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=38C2FF&center=true&vCenter=true&width=940&lines=Hi+%F0%9F%91%8B%2C+I'm+Fakhar+Imam+Zikri;AI+Engineer+%7C+RAG+%26+LLM+Agents;AI+Specialist+%40+IdeoMetriX" alt="Typing SVG" />
 </h1>
 
 <div align="center">
@@ -26,33 +26,29 @@
 class FakharImamZikri:
     def __init__(self):
         self.username = "rahkaf"
-        self.role = "AI/ML Enthusiast & Data Scientist in the Making"
-        self.education = "BSCS with AI/ML Specialization"
-        self.experience = "Data Science & ML Intern @ BeeNeural Pvt Ltd"
-        self.location = "Yasin Ghizer, Gilgit-Baltistan, PK"
+        self.role = "AI Engineer | RAG, LLM agents and self-hosted inference"
+        self.current = "AI Specialist @ IdeoMetriX"
+        self.previous = "AI/ML Developer, then Research Assistant @ BeeNeural"
+        self.education = "B.S. Computer Science, Karakoram International University"
+        self.location = "Gilgit, Gilgit-Baltistan, PK (UTC+5)"
+        self.portfolio = "https://rahkaf.github.io/"
         self.email = "rkfmami@gmail.com"
-        
+
     def current_projects(self):
         return [
-            "🎯 Facial Recognition Model (CNN + OpenCV)",
-            "✈️ Flight Delay Prediction System",
-            "🤖 XBOW - GPT-4o API Integration",
-            "💬 LMS Chatbot for Student Assistance"
+            "AI Research Assistant - six-stage LangChain pipeline, cited reports",
+            "CodeOracle - codebase assistant with cited answers",
+            "EduGuide StudyBuddy - RAG study assistant, live demo",
+            "MediQuery / CropGuard - documented FastAPI and Flask builds",
         ]
-    
+
     def skills(self):
         return {
-            "languages": ["Python", "C", "JavaScript", "HTML", "CSS"],
-            "ml_frameworks": ["PyTorch", "TensorFlow", "Scikit-learn"],
-            "data_science": ["Pandas", "NumPy", "Matplotlib", "Seaborn"],
-            "web_frameworks": ["FastAPI", "Streamlit", "Flask"],
-            "tools": ["Docker", "Git", "Jupyter", "VS Code"],
-            "databases": ["MySQL", "MongoDB"],
-            "deployment": ["Hugging Face Spaces", "Docker", "Cloud Platforms"]
+            "languages": ["Python", "JavaScript", "HTML", "CSS"],
+            "ai": ["LangChain", "RAG", "ChromaDB", "Ollama", "FastAPI", "Streamlit"],
+            "ml": ["PyTorch", "TensorFlow", "scikit-learn", "OpenCV"],
+            "tools": ["Docker", "Git", "GitHub Actions", "VS Code"],
         }
-    
-    def fun_fact(self):
-        return "When I see a river, I zone out like I'm being hypnotized 🌊✨"
 ```
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
@@ -153,6 +149,7 @@ When I see a river, I zone out like I'm being hypnotized and go into deep though
 
 <div align="center">
   
+[![Portfolio](https://img.shields.io/badge/Portfolio-rahkaf.github.io-007A63?style=for-the-badge&logo=githubpages&logoColor=white)](https://rahkaf.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fakhar-imam-zikri)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/fakhar.imam_)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahkaf)
